@@ -36,5 +36,5 @@ sleep 30.0
 cd $HOME
 fi
 sleep 30.0
-cd $HOME/ighack
+cd $HOME/igbrute
 bash ighack.sh
